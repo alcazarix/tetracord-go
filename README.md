@@ -1,10 +1,16 @@
-# Alcazarix Accountability for Go
+# Alcazarix Tetracord for Go
+
+Independent cryptographic accountability for autonomous systems.
 
 Prepare signed commitments for an autonomous workflow and check them locally. The participant SDK also provides a client for an enrolled evaluation and a wrapper for a separately supplied evidence reader.
 
-**v0.1.0 source preview · pilot-v1 draft · synthetic data only.** The SDK source and examples use [Apache-2.0](LICENSE). Use the versioned source archive for this evaluation. The draft profile can change.
+**v0.2.0 source preview · pilot-v1 draft · synthetic data only.** The SDK source and examples use [Apache-2.0](LICENSE). Use the versioned source archive for this evaluation. The draft profile can change.
 
-[Developer documentation](https://alcazarix.com/developers) · [Agentic Accountability](https://alcazarix.com/agentic-accountability) · [Discuss a synthetic evaluation](https://alcazarix.com/contact?interest=agentic-accountability)
+[Tetracord developer documentation](https://alcazarix.com/developers) · [Alcazarix Tetracord](https://alcazarix.com/agentic-accountability) · [Discuss a synthetic evaluation](https://alcazarix.com/contact?interest=agentic-accountability)
+
+## Moving from v0.1.0
+
+Change the module path in your application and imports to `github.com/alcazarix/tetracord-go`. The Go package name remains `accountability`. The example uses the alias `ax`. The draft `pilot-v1` wire identifiers, records and prepared requests are unchanged. Preserve original signatures, enrollment and receipts. See the [migration notes](CHANGELOG.md).
 
 ## Check a quarterly report release
 

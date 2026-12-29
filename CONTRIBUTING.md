@@ -1,4 +1,4 @@
-# Contributing to Alcazarix Accountability for Go
+# Contributing to Alcazarix Tetracord for Go
 
 To propose a change, [contact Alcazarix](https://alcazarix.com/contact?interest=agentic-accountability) with a description and the affected SDK version. Use the [Apache License, Version 2.0](LICENSE) for SDK and example contributions. Keep sensitive issues in the [private reporting process](SECURITY.md).
 

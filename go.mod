@@ -1,4 +1,4 @@
-module github.com/alcazarix/alcazarix-accountability-go
+module github.com/alcazarix/tetracord-go
 
 go 1.24
 

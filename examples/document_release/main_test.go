@@ -5,7 +5,7 @@ import (
 	"encoding/json"
 	"testing"
 
-	ax "github.com/alcazarix/alcazarix-accountability-go"
+	ax "github.com/alcazarix/tetracord-go"
 )
 
 func TestQuarterlyRelease(t *testing.T) {

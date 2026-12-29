@@ -13,7 +13,7 @@ import (
 	"os"
 	"time"
 
-	ax "github.com/alcazarix/alcazarix-accountability-go"
+	ax "github.com/alcazarix/tetracord-go"
 	"github.com/fxamacker/cbor/v2"
 )
 

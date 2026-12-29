@@ -1,4 +1,4 @@
-// Package accountability is the participant client for the Alcazarix pilot-v1 sandbox.
+// Package accountability is the participant client for the Alcazarix Tetracord pilot-v1 sandbox.
 package accountability
 
 import (
