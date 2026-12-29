@@ -1,0 +1,10 @@
+.DS_Store
+/document_release
+/bin/
+/dist/
+*.test
+*.out
+*.pem
+*.key
+.env
+.env.*

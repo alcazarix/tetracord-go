@@ -1,0 +1,16 @@
+{
+  "_type": "https://in-toto.io/Statement/v1",
+  "subject": [
+    {
+      "name": "release-policy",
+      "digest": {
+        "sha256": "0ae8214f119a5cde71043275599fd5435bd0debcc132f7c905820e7e3a2550ab"
+      }
+    }
+  ],
+  "predicateType": "https://example.invalid/approved-configuration/v0",
+  "predicate": {
+    "approvedBy": "spiffe://tenant.example/owner",
+    "salt": "pEIpJM5qSa2FRiv8zXEqkg"
+  }
+}
